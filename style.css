@@ -1,0 +1,169 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #090414;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    padding: 40px;
+}
+
+
+
+h1{
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+h1 i{
+    color: #a804ee;
+}
+
+p{
+    color: #cfcfcf;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+
+
+.icoragem{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.icoragem label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.icoragem input{
+    width: 100%;
+    height: 30px;
+}
+
+
+
+.ipaciencia{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.ipaciencia label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.ipaciencia input{
+    width: 100%;
+    height: 30px;
+}
+
+
+.iautoestima{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.iautoestima label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.iautoestima input{
+    width: 100%;
+    height: 15px;
+}
+
+
+
+.imotivacao{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.imotivacao label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.imotivacao input{
+    width: 100%;
+    height: 15px;
+}
+
+
+
+.iamor{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+}
+
+.iamor label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.iamor input{
+    width: 100%;
+    height: 15px;
+}
+
+
+
+.iinterna{
+    background-color: #1b1033;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    font-size: 30px;
+}
+
+.iinterna p{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: white;
+}
+
+
+
+.botao{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.botao button{
+    padding: 15px 40px;
+    border: none;
+    border-radius: 15px;
+    background-color: #c056ff;
+    color: hsl(290, 92%, 10%);
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botao button:hover{
+    background-color: #d980ff;
+    transform: scale(1.05);
+}
